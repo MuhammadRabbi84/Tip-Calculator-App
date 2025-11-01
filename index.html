@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/media.css">
+
+  <title>Frontend Mentor | Tip calculator app</title>
+
+</head>
+<body>
+
+  <div class="main-container ds-flex">
+
+    <header>
+      <h1 class="title">Spli <br> Tter</h1>
+    </header>
+
+    
+    <main>
+      
+      <div class="tip_calculator-container ds-flex">
+        
+        <section class="bill-container">
+          <div class="input-container">
+            <label class="label" for="bill">Bill</label>
+            <p class="error-msg bill-error">Numbers only</p>
+            <div class="input-wrap">
+              <img src="images/icon-dollar.svg" alt="dollar-image" class="dollar-icon">
+              <input class="input-field calc-input" type="text" name="bill" id="bill" placeholder="0" inputmode="numeric" maxlength="6" aria-label="Bill value">
+            </div>
+          </div>
+
+          <fieldset class="tip-container">
+            <legend class="label"> Select Tip % </legend>
+          
+            <div class="tips">
+              <button class="tip" type="button">5%</button>
+              <button class="tip" type="button">10%</button>
+              <button class="tip" type="button">15%</button>
+              <button class="tip" type="button">25%</button>
+              <button class="tip" type="button">50%</button>
+              <input class="custom-tip calc-input" type="text" name="custom-tip" id="custom-tip" placeholder="Custom" maxlength="3" aria-label="Custom Tip">
+            </div>
+          </fieldset>
+  
+          <div class="input-container">
+            <label class="label" for="person">Number of People</label>
+            <p class="error-msg person-error">Numbers only</p>
+            <div class="input-wrap">
+              <img src="images/icon-person.svg" alt="person-image" class="person-icon">
+              <input class="input-field calc-input" type="text" name="person" id="person" placeholder="0" maxlength="4" inputmode="numeric" aria-label="Person count">
+            </div>
+          </div>
+        </section>
+
+
+        <section class="result-container">
+          <div class="result">
+            <div class="tip_amount-container ds-flex">
+              <div class="amount-text">
+                <p>Tip Amount</p>
+                <span>/ person</span>
+              </div>
+              <div class="amount-number">
+                <span class="tip-amount amount">0.00</span>
+              </div>
+            </div>
+      
+            <div class="total_amount-container ds-flex">
+              <div class="amount-text">
+                <p>Total</p>
+                <span>/ person</span>
+              </div>
+              <div class="amount-number">
+                <span class="total-amount amount">0.00</span>
+              </div>
+            </div>
+          </div>
+        
+          <button class="reset-btn" id="resetButton" type="button">Reset</button>
+        </section>
+      
+      </div>
+    </main>
+    
+    <fotter class="attribution">
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+      Coded by <a href="https://github.com/MuhammadRabbi84" target="_blank">Muhammad Rabbi</a>.
+    </fotter>
+    
+  </div>
+
+
+  <script src="script/script.js"></script>
+
+</body>
+</html>
